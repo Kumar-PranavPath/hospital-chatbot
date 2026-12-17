@@ -462,6 +462,16 @@ def chatbot_response(user_message, session):
         # BOOKING MODE
         # =====================================================
         if booking_started:
+                        # Allow cancellation intent during booking
+            if predict_intent(user_message) == "cancel_appointment":
+                appointment_state = AppointmentState()
+                booking_started = False
+                cancellation_state = CancellationState()
+                cancellation_started = True
+                return (
+                    "Sure! I can help you cancel an appointment. "
+                    "What name was it booked under?"
+                )
             # Allow user to cancel the booking process
             if user_message.lower().strip() in [
                 "cancel",
