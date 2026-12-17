@@ -1,0 +1,109 @@
+text,intent
+I want to book an appointment,book_appointment
+I need to book a doctor,book_appointment
+I want to see a doctor,book_appointment
+Can I schedule an appointment,book_appointment
+I need an appointment,book_appointment
+I want to consult a doctor,book_appointment
+Please book an appointment for me,book_appointment
+I want to meet a doctor,book_appointment
+How can I book an appointment,book_appointment
+I need to schedule a doctor visit,book_appointment
+Book me an appointment,book_appointment
+I want to make an appointment,book_appointment
+I need to cancel my appointment,cancel_appointment
+Cancel my appointment,cancel_appointment
+I want to cancel my doctor appointment,cancel_appointment
+Please cancel my booking,cancel_appointment
+How do I cancel my appointment,cancel_appointment
+I need to cancel a booking,cancel_appointment
+What are the hospital timings,hospital_timings
+What time does the hospital open,hospital_timings
+What time does the hospital close,hospital_timings
+When is the hospital open,hospital_timings
+Tell me the hospital timings,hospital_timings
+What are your working hours,hospital_timings
+When does the hospital start,hospital_timings
+When does the hospital close,hospital_timings
+What are the visiting hours,visiting_hours
+When can I visit a patient,visiting_hours
+What time can I visit patients,visiting_hours
+Tell me the visiting hours,visiting_hours
+When are patient visiting hours,visiting_hours
+Can I visit a patient today,visiting_hours
+What are the visiting timings,visiting_hours
+Where is the cardiology department,department_location
+Where is cardiology,department_location
+Where can I find the cardiology department,department_location
+How do I reach cardiology,department_location
+Where is the emergency department,department_location
+Where is the pharmacy,department_location
+Where is the laboratory,department_location
+Where is the radiology department,department_location
+What departments are available,available_departments
+Which departments do you have,available_departments
+Tell me the available departments,available_departments
+What medical departments are there,available_departments
+Which specialties are available,available_departments
+What departments can I visit,available_departments
+What doctors are available,doctor_availability
+Which doctors are available,doctor_availability
+Is a doctor available today,doctor_availability
+Which doctors can I see,doctor_availability
+Do you have a cardiologist,doctor_availability
+Is there a cardiologist available,doctor_availability
+What doctors can I book,doctor_availability
+How much is the consultation fee,consultation_fee
+What is the consultation fee,consultation_fee
+How much does a doctor consultation cost,consultation_fee
+What is the doctor fee,consultation_fee
+Tell me the consultation charges,consultation_fee
+How much do I have to pay for consultation,consultation_fee
+Do you have emergency services,emergency_services
+Is emergency treatment available,emergency_services
+Where is emergency,emergency_services
+Can I get emergency treatment,emergency_services
+Does the hospital have an emergency department,emergency_services
+Is there an emergency room,emergency_services
+"Hi","greeting"
+"Hello","greeting"
+"Hey","greeting"
+"Hi there","greeting"
+"Hello there","greeting"
+"Good morning","greeting"
+"Good afternoon","greeting"
+"Good evening","greeting"
+"I want to make an appointment","book_appointment"
+"I need to see a doctor","book_appointment"
+"I want to consult a doctor","book_appointment"
+"I need a doctor's appointment","book_appointment"
+"I want to schedule a consultation","book_appointment"
+"Can I see a doctor tomorrow?","book_appointment"
+"I need an appointment for my heart problem","book_appointment"
+"I want to visit the cardiologist","book_appointment"
+"Which doctors are available?","doctor_availability"
+"What doctors are available?","doctor_availability"
+"Which doctor is available today?","doctor_availability"
+"Which doctors are available tomorrow?","doctor_availability"
+"Is a cardiologist available?","doctor_availability"
+"Is Dr. Sharma available?","doctor_availability"
+"What time is the doctor available?","doctor_availability"
+"What appointment slots are available?","doctor_availability"
+"Are there any doctors available from 1 PM to 3 PM?","doctor_availability"
+"How much does a consultation cost?","consultation_fee"
+"What is the consultation fee?","consultation_fee"
+"How much do I have to pay for a doctor?","consultation_fee"
+"What are the doctor's charges?","consultation_fee"
+"How much is a cardiology consultation?","consultation_fee"
+"What is the fee for seeing a doctor?","consultation_fee"
+"What departments does the hospital have?","available_departments"
+"Which departments are available?","available_departments"
+"What medical departments are there?","available_departments"
+"Do you have a cardiology department?","available_departments"
+"Does the hospital have a neurology department?","available_departments"
+"How do I book an appointment?","book_appointment"
+"How can I make an appointment?","book_appointment"
+"What is the process for booking an appointment?","book_appointment"
+"I want to cancel my appointment","cancel_appointment"
+"How can I cancel my appointment?","cancel_appointment"
+"I need to cancel my doctor's appointment","cancel_appointment"

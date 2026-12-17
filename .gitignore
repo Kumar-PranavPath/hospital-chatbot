@@ -1,0 +1,17 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+# Old backup
+backup chat
