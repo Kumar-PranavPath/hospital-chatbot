@@ -12,6 +12,12 @@ appointment_dates = [
     for day in range(1, 8)
 ]
 
+# Prevent duplicate doctor records.
+cursor.execute("""
+    CREATE UNIQUE INDEX IF NOT EXISTS idx_doctors_unique
+    ON doctors (name, department)
+""")
+
 # Preserve existing doctors.
 doctors = [
     ("Dr. Sharma", "Cardiology", 500),

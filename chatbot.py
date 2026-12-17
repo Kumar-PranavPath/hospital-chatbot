@@ -69,7 +69,7 @@ def normalize_department(message):
         f"{message} -> {best_match} ({score:.1f})"
     )
     # Use a much higher threshold for fuzzy matching
-    if score >= 85:
+    if score >= 70:
         return best_match
     return None
 # =========================================================
