@@ -1,0 +1,50 @@
+text,intent
+I would like to schedule a doctor visit,book_appointment
+Can I make an appointment with a doctor,book_appointment
+I need to see a doctor,book_appointment
+Help me book a consultation,book_appointment
+I want to schedule a medical consultation,book_appointment
+I want to withdraw my booking,cancel_appointment
+Please cancel my doctor appointment,cancel_appointment
+I no longer need my appointment,cancel_appointment
+Help me cancel my booking,cancel_appointment
+I need to remove my appointment,cancel_appointment
+Which doctors are available,doctor_availability
+Can I see the list of available doctors,doctor_availability
+Tell me which doctors I can consult,doctor_availability
+Is a doctor available for consultation,doctor_availability
+What is the price of a doctor consultation,consultation_fee
+How much do I need to pay for a checkup,consultation_fee
+Tell me the doctor's consultation charges,consultation_fee
+What are the medical consultation costs,consultation_fee
+Which medical departments do you have,available_departments
+Show me the list of hospital departments,available_departments
+What specialties are available here,available_departments
+Which departments can I visit,available_departments
+When does the hospital open,hospital_timings
+What time does the hospital close,hospital_timings
+Tell me the hospital working hours,hospital_timings
+When can I visit the hospital,hospital_timings
+When can visitors meet patients,visiting_hours
+What time are patients allowed visitors,visiting_hours
+Tell me the patient visiting schedule,visiting_hours
+When are visiting hours,visiting_hours
+Where can I find this department,department_location
+Tell me the location of the department,department_location
+Which floor is the department on,department_location
+Where is the department situated,department_location
+Hello there,greeting
+Good morning,greeting
+Good evening,greeting
+Hey there,greeting
+Greetings,greeting
+Can I get emergency medical help,emergency_services
+Does the hospital handle emergencies,emergency_services
+Is emergency care available,emergency_services
+Where should I go for emergency treatment,emergency_services
+Show my booked appointments,view_appointment
+When is my next appointment,view_appointment
+Can you check my existing booking,view_appointment
+I want to see my appointment details,view_appointment
+Do I have any appointments booked,view_appointment
+Display my appointment information,view_appointment

@@ -1,3 +1,4 @@
+
 import pandas as pd
 import joblib
 
@@ -8,14 +9,14 @@ from sklearn.pipeline import Pipeline
 from sklearn.metrics import accuracy_score, classification_report
 
 
-# 1. Load training data
+# 1. Load original training data
 data = pd.read_csv("data/intents.csv")
 
 X = data["text"]
 y = data["intent"]
 
 
-# 2. Split data into training and testing
+# 2. Split original data BEFORE augmentation
 X_train, X_test, y_train, y_test = train_test_split(
     X,
     y,
@@ -25,7 +26,22 @@ X_train, X_test, y_train, y_test = train_test_split(
 )
 
 
-# 3. Create TF-IDF + LinearSVC model
+# 3. Load augmented examples
+augmented_data = pd.read_csv("data/intents_augmented.csv")
+
+# Add augmented examples only to training data
+X_train = pd.concat(
+    [X_train, augmented_data["text"]],
+    ignore_index=True
+)
+
+y_train = pd.concat(
+    [y_train, augmented_data["intent"]],
+    ignore_index=True
+)
+
+
+# 4. Create TF-IDF + LinearSVC model
 model = Pipeline([
     (
         "tfidf",
@@ -41,22 +57,28 @@ model = Pipeline([
 ])
 
 
-# 4. Train the model
+# 5. Train model
 model.fit(X_train, y_train)
 
 
-# 5. Test the model
+# 6. Evaluate on untouched original test data
 predictions = model.predict(X_test)
 
 accuracy = accuracy_score(y_test, predictions)
 
+print("Training examples:", len(X_train))
+print("Testing examples:", len(X_test))
 print("Model Accuracy:", accuracy)
 
 print("\nClassification Report:")
-print(classification_report(y_test, predictions))
+print(classification_report(
+    y_test,
+    predictions,
+    zero_division=0
+))
 
 
-# 6. Save the trained model
+# 7. Save model
 joblib.dump(model, "models/intent_model.pkl")
 
 print("\nModel saved successfully!")
